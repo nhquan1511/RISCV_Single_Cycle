@@ -1,0 +1,203 @@
+{
+    "MlibObjs": {},
+    "SIMBData": {
+        "archive": "archive.1/_6343_archive_1.a",
+        "bytes": 120113,
+        "out": "amcQwB.o"
+    },
+    "NameTable": {
+        "std": [
+            "std",
+            "reYIK",
+            "module",
+            1
+        ],
+        "...MASTER...": [
+            "SIM",
+            "amcQw",
+            "module",
+            7
+        ],
+        "tb_register_file": [
+            "tb_register_file",
+            "Etmsf",
+            "module",
+            2
+        ],
+        "decoder_532": [
+            "decoder_532",
+            "UPLBv",
+            "module",
+            3
+        ],
+        "mux_321": [
+            "mux_321",
+            "m7VWM",
+            "module",
+            4
+        ],
+        "mux_81": [
+            "mux_81",
+            "c39N7",
+            "module",
+            5
+        ],
+        "register_32_0000": [
+            "register_32_0000",
+            "Z6asm",
+            "module",
+            6
+        ]
+    },
+    "PrevCompiledModules": {
+        "mux_321": {
+            "m7VWM_d": {
+                "archive": "archive.1/_6343_archive_1.a",
+                "out": "m7VWM_d.o",
+                "mod": "mux_321",
+                "bytes": 32048,
+                "mode": 4,
+                "checksum": 0
+            }
+        },
+        "std": {
+            "reYIK_d": {
+                "archive": "archive.1/_prev_archive_1.a",
+                "out": "reYIK_d.o",
+                "mod": "std",
+                "bytes": 41434,
+                "mode": 4,
+                "checksum": 0
+            }
+        },
+        "register_32_0000": {
+            "Z6asm_d": {
+                "archive": "archive.1/_prev_archive_1.a",
+                "out": "Z6asm_d.o",
+                "mod": "register_32_0000",
+                "bytes": 77318,
+                "mode": 4,
+                "checksum": 0
+            }
+        },
+        "mux_81": {
+            "c39N7_d": {
+                "archive": "archive.1/_6343_archive_1.a",
+                "out": "c39N7_d.o",
+                "mod": "mux_81",
+                "bytes": 28780,
+                "mode": 4,
+                "checksum": 0
+            }
+        },
+        "tb_register_file": {
+            "Etmsf_d": {
+                "archive": "archive.1/_6343_archive_1.a",
+                "out": "Etmsf_d.o",
+                "mod": "tb_register_file",
+                "bytes": 38670,
+                "mode": 4,
+                "checksum": 0
+            }
+        },
+        "...MASTER...": {
+            "amcQw_d": {
+                "out": "objs/amcQw_d.o",
+                "mod": "...MASTER...",
+                "bytes": 7750,
+                "mode": 4,
+                "checksum": 0
+            }
+        },
+        "decoder_532": {
+            "UPLBv_d": {
+                "archive": "archive.1/_6343_archive_1.a",
+                "out": "UPLBv_d.o",
+                "mod": "decoder_532",
+                "bytes": 15506,
+                "mode": 4,
+                "checksum": 0
+            }
+        }
+    },
+    "stat": {
+        "Frontend(%)": 62.375909174180194,
+        "ru_self_cgstart": {
+            "ru_nivcsw": 42,
+            "ru_utime_sec": 0.12598000000000001,
+            "ru_stime_sec": 0.16097500000000001,
+            "ru_maxrss_kb": 73204,
+            "ru_nvcsw": 14,
+            "ru_minflt": 23704,
+            "ru_majflt": 0
+        },
+        "ru_childs_cgstart": {
+            "ru_nivcsw": 16,
+            "ru_utime_sec": 0.0009990000000000001,
+            "ru_stime_sec": 0.030995000000000002,
+            "ru_maxrss_kb": 19968,
+            "ru_nvcsw": 8,
+            "ru_minflt": 3670,
+            "ru_majflt": 0
+        },
+        "nQuads": 5321,
+        "peak_mem_kb": 232660,
+        "quadSpeed": 70023.292845017044,
+        "nMops": 12735,
+        "totalObjSize": 240545,
+        "ru_self_end": {
+            "ru_nivcsw": 50,
+            "ru_utime_sec": 0.20196900000000001,
+            "ru_stime_sec": 0.228965,
+            "ru_maxrss_kb": 82472,
+            "ru_nvcsw": 16,
+            "ru_minflt": 28205,
+            "ru_majflt": 1
+        },
+        "outputSizePerQuad": 45.206728058635598,
+        "ru_childs_end": {
+            "ru_nivcsw": 18,
+            "ru_utime_sec": 0.0009990000000000001,
+            "ru_stime_sec": 0.036993999999999999,
+            "ru_maxrss_kb": 26460,
+            "ru_nvcsw": 9,
+            "ru_minflt": 4200,
+            "ru_majflt": 0
+        },
+        "mopSpeed": 167590.04592770006,
+        "mop/quad": 2.393347115203909,
+        "CodeGen(%)": 37.624090825819806
+    },
+    "CompileStatus": "Successful",
+    "CompileStrategy": "fullobj",
+    "CurCompileUdps": {},
+    "CurCompileModules": [
+        "...MASTER...",
+        "std",
+        "tb_register_file",
+        "tb_register_file",
+        "decoder_532",
+        "decoder_532",
+        "mux_321",
+        "mux_321",
+        "mux_81",
+        "mux_81",
+        "register_32_0000"
+    ],
+    "LVLData": [
+        "SIM"
+    ],
+    "PEModules": [],
+    "CompileProcesses": [
+        "cgproc.6343.json"
+    ],
+    "Misc": {
+        "archive_dir": "archive.1",
+        "default_output_dir": "csrc",
+        "cwd": "/mnt/hgfs/RISCV_SingleCycle_VMWare/02_sim",
+        "csrc": "csrc",
+        "csrc_abs": "/mnt/hgfs/RISCV_SingleCycle_VMWare/02_sim/csrc",
+        "daidir_abs": "/mnt/hgfs/RISCV_SingleCycle_VMWare/02_sim/simv.daidir",
+        "daidir": "simv.daidir"
+    }
+}

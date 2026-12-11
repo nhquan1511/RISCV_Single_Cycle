@@ -1,0 +1,10 @@
+/mnt/hgfs/RISCV_SingleCycle_VMWare/00_src/COMPONENTS/d_flip_flop.sv
+/mnt/hgfs/RISCV_SingleCycle_VMWare/00_src/COMPONENTS/decoder_532.sv
+/mnt/hgfs/RISCV_SingleCycle_VMWare/00_src/COMPONENTS/mux_161.sv
+/mnt/hgfs/RISCV_SingleCycle_VMWare/00_src/COMPONENTS/mux_21.sv
+/mnt/hgfs/RISCV_SingleCycle_VMWare/00_src/COMPONENTS/mux_321.sv
+/mnt/hgfs/RISCV_SingleCycle_VMWare/00_src/COMPONENTS/mux_41.sv
+/mnt/hgfs/RISCV_SingleCycle_VMWare/00_src/COMPONENTS/mux_81.sv
+/mnt/hgfs/RISCV_SingleCycle_VMWare/00_src/COMPONENTS/register_32.sv
+/mnt/hgfs/RISCV_SingleCycle_VMWare/00_src/CORE/register_file.sv
+/mnt/hgfs/RISCV_SingleCycle_VMWare/01_tb/regfile_tb.sv

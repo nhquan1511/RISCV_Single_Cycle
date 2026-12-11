@@ -1,0 +1,44 @@
+{
+    "std": [
+        "std",
+        "reYIK",
+        "module",
+        1
+    ],
+    "decoder_532": [
+        "decoder_532",
+        "UPLBv",
+        "module",
+        3
+    ],
+    "tb_register_file": [
+        "tb_register_file",
+        "Etmsf",
+        "module",
+        2
+    ],
+    "mux_321": [
+        "mux_321",
+        "m7VWM",
+        "module",
+        4
+    ],
+    "mux_81": [
+        "mux_81",
+        "c39N7",
+        "module",
+        5
+    ],
+    "...MASTER...": [
+        "SIM",
+        "amcQw",
+        "module",
+        7
+    ],
+    "register_32_0000": [
+        "register_32_0000",
+        "Z6asm",
+        "module",
+        6
+    ]
+}

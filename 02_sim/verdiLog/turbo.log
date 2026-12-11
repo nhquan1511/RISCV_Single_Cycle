@@ -1,0 +1,3 @@
+Command Line: /home/albert/MyPrograms/synopsys/Verdi3_L-2016.06-1/platform/LINUXAMD64/bin/Novas -ssf dump.fsdb
+uname(Linux localhost.localdomain 2.6.32-754.27.1.el6.x86_64 #1 SMP Tue Jan 28 14:11:45 UTC 2020 x86_64)
+au time 65.830062 5.526160 5.223205 delta 451874816 451874816 total 828370944 828370944
